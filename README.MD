@@ -1,0 +1,2 @@
+# Video Object Tracker #
+This program will load a video file using OpenCV and will detect and track all objects in the video that belong to a COCO class. The processed video frames are then saved to a video file.
